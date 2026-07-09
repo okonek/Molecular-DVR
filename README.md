@@ -20,3 +20,7 @@ The spectrum and other calculated properties will be saved in `final-curves` fol
 ## `MolecularConstants.wl` module
 
 This is a helper module required to make `DVR.wl` work. It holds useful physical constants and multipole expansion coefficients of the interaction potential.
+
+## Notes
+
+The importing of nonadiabatic mass corrections from the g-factor files is not implemented in this version, however it is fairly straightforward in implementation.
